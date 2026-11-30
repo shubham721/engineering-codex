@@ -497,3 +497,29 @@ return 1
 **Estimation (example).** 10M DAU × 100 requests = 1B requests/day, ~12K/s average. A counter entry of ~50 bytes per active user is ~500 MB for 10M users, which fits in one Redis cluster.
 
 **Monitoring.** Track the allowed vs rejected ratio per rule, limiter latency, and Redis memory/CPU. Alert on sudden spikes in rejections (attack or a bad rule).
+
+
+
+
+
+
+see section on [`Token Bucket`](#Token Bucket)
+
+
+
+In a hole in the ground there lived a hobbit. Not a nasty, dirty, wet hole, filled with the ends
+of worms and an oozy smell, nor yet a dry, bare, sandy hole with nothing in it to sit down on or to
+eat: it was a [hobbit-hole](https://en.wikipedia.org/wiki/Hobbit#Lifestyle "Hobbit lifestyles"), and that means comfort.
+
+
+
+In a hole in the ground there lived a hobbit. Not a nasty, dirty, wet hole, filled with the ends
+of worms and an oozy smell, nor yet a dry, bare, sandy hole with nothing in it to sit down on or to
+eat: it was a [hobbit-hole][1], and that means comfort.
+
+[1]: <https://en.wikipedia.org/wiki/Hobbit#Lifestyle> "Hobbit lifestyles"
+
+
+- [ ] finish the things pending
+
+>[!warning] **Warning:** Do not push the big red button.

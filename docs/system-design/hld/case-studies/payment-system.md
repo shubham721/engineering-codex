@@ -216,3 +216,9 @@ We also send the PSP a unique UUID and the PSP returns a corresponding token. Th
 
 > [!info] Added
 > **Interview tips:** lead with correctness, not throughput (10 TPS). Make idempotency, the ledger/double-entry, and reconciliation the three headline ideas. Mention that a payment is a **state machine**: `NOT_STARTED → EXECUTING → SUCCESS | FAILED (→ retry → DLQ)`, and that every transition is persisted before the next side effect.
+
+
+
+> [!warning] Added
+> this is a warning
+

@@ -4,6 +4,7 @@ tags: [hld, billing, metering, pricing, invoices]
 status: draft
 ---
 
+
 # Billing System
 
 Designing a billing system like AWS involves managing various services, usage tracking, pricing models and customer billing. AWS's billing system handles metered billing, subscription services, dynamic pricing and invoice generation.
@@ -16,7 +17,7 @@ Designing a billing system like AWS involves managing various services, usage tr
 4. **Pricing engine:** calculates costs dynamically based on usage.
 5. **Billing and invoice management:** generates invoices from calculated charges and manages payments.
 6. **Notification module:** sends billing notifications and usage alerts to users.
-7. **Reporting and analytics:** provides detailed cost breakdowns and analytics.
+7. **Reporting and analytics** : provides detailed cost breakdowns and analytics.
 
 ## Detailed design
 
@@ -224,16 +225,18 @@ Analytics table stores historical usage and cost data.
 - **Backend:** Java (Spring Boot) or Node.js for REST APIs.
 - **Python** for analytics and reporting (optional).
 
-| Module | Database type | Recommended |
-|---|---|---|
-| Admin (pricing) | Relational (SQL) | Amazon RDS (MySQL/PostgreSQL), Google Cloud SQL |
-| User/customer (user data) | Relational (SQL) | Amazon RDS (PostgreSQL), Google Cloud SQL |
-| User/customer (metrics) | Time-series | Amazon Timestream, InfluxDB, Prometheus |
-| Service management (logs) | NoSQL (document) | Amazon DynamoDB, MongoDB, Cassandra |
-| Pricing engine | Relational or NoSQL | Amazon Aurora, DynamoDB |
-| Billing & invoice management | Relational (SQL) | Amazon RDS (PostgreSQL/MySQL), Oracle |
-| Notification | NoSQL or message queue | DynamoDB, SQS, Kafka |
-| Reporting & analytics | Data warehouse | Redshift, BigQuery, Snowflake |
+
+
+| Module                       | Database type          | Recommended                                     |
+| ---------------------------- | ---------------------- | ----------------------------------------------- |
+| Admin (pricing)              | Relational (SQL)       | Amazon RDS (MySQL/PostgreSQL), Google Cloud SQL |
+| User/customer (user data)    | Relational (SQL)       | Amazon RDS (PostgreSQL), Google Cloud SQL       |
+| User/customer (metrics)      | Time-series            | Amazon Timestream, InfluxDB, Prometheus         |
+| Service management (logs)    | NoSQL (document)       | Amazon DynamoDB, MongoDB, Cassandra             |
+| Pricing engine               | Relational or NoSQL    | Amazon Aurora, DynamoDB                         |
+| Billing & invoice management | Relational (SQL)       | Amazon RDS (PostgreSQL/MySQL), Oracle           |
+| Notification                 | NoSQL or message queue | DynamoDB, SQS, Kafka                            |
+| Reporting & analytics        | Data warehouse         | Redshift, BigQuery, Snowflake                   |
 
 ## Added: deep dives
 
